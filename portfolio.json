@@ -1,0 +1,8 @@
+{
+  "title": "Système Urologique Intelligent basé sur l’IA",
+  "description": "Application de type RAG (Retrieval-Augmented Generation) dédiée au domaine urologique. Elle offre une assistance complète aux médecins et patients grâce à un module de questions/réponses intelligent, la détection d’anomalies dans les images radiologiques (échographies, scanners, IRM) et l’analyse automatique des résultats d’examens urinaires. Le dossier de données est très volumineux (plus de 5 Go) et dépasse la limite de GitHub, vous pouvez donc le consulter via mon Google Drive.",
+  "technologies": ["Python", "TensorFlow", "LangChain", "Ollama", "OpenAI API", "FastAPI", "React"],
+  "videoEmbedUrl": "https://www.youtube.com/embed/wYsOVuxVGY4",
+  "liveUrl": "http://localhost:8000/urology-assistant",
+  "dataUrl_DRIVE": ""
+}
